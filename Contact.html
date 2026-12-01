@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact - Hiro Corp.</title>
     <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         body {
             background-image: url("contact.jpg");
@@ -34,10 +36,18 @@
             align-items: flex-start;
             gap: 5px;
             width: 100%;
-            background-color: white;
+            background-color: #ffffff;
             padding: 15px 20px;
             border-radius: 8px;
             border: 2px solid #575757;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-2px);
+            border-color: #000000;
+            background-color: #fafafa;
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.14);
         }
 
         .contact-type {
@@ -45,6 +55,22 @@
             font-size: 12px;
             font-weight: bold;
             color: #000000;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .contact-type i {
+            font-size: 15px;
+            color: #000000;
+            width: 18px;
+            text-align: center;
+            transition: transform 0.2s ease, color 0.2s ease;
+        }
+
+        .contact-card:hover .contact-type i {
+            transform: scale(1.18);
+            color: #575757;
         }
 
         .contact-value {
@@ -52,6 +78,7 @@
             font-size: 16px;
             color: #222222;
             text-decoration: none;
+            transition: color 0.2s ease;
         }
 
         a.contact-value:hover {
@@ -78,27 +105,27 @@
 
     <div class="contact-list">
         <div class="contact-card">
-            <p class="contact-type">EMAIL ADDRESS</p>
-            <a href="mailto:nytzefhiroconcepcion03@gmail.com">nytzefhiroconcepcion03@gmail.com</a>
+            <p class="contact-type"><i class="fa-solid fa-envelope"></i> EMAIL ADDRESS</p>
+            <a class="contact-value" href="mailto:nytzefhiroconcepcion03@gmail.com">nytzefhiroconcepcion03@gmail.com</a>
         </div>
 
         <div class="contact-card">
-            <p class="contact-type">FACEBOOK PROFILE</p>
+            <p class="contact-type"><i class="fa-brands fa-facebook"></i> FACEBOOK PROFILE</p>
             <a class="contact-value" href="https://www.facebook.com/share/1CopKxRWvo/" target="_blank" rel="noopener noreferrer">Nyt Zefhiro C. Concepcion</a>
         </div>
 
         <div class="contact-card">
-            <p class="contact-type">INSTAGRAM PROFILE</p>
+            <p class="contact-type"><i class="fa-brands fa-instagram"></i> INSTAGRAM PROFILE</p>
             <a class="contact-value" href="https://www.instagram.com/nzefhiro?fqnt=MTgxZzQxcXp5MTg2Zw==" target="_blank" rel="noopener noreferrer">@nzefhiro</a>
         </div>
 
         <div class="contact-card">
-            <p class="contact-type">PHONE NUMBER</p>
+            <p class="contact-type"><i class="fa-solid fa-phone"></i> PHONE NUMBER</p>
             <p class="contact-value">+63 999 999 9999</p>
         </div>
 
         <div class="contact-card">
-            <p class="contact-type">ADDRESS</p>
+            <p class="contact-type"><i class="fa-solid fa-location-dot"></i> ADDRESS</p>
             <p class="contact-value">123 Swiss, Switzerland</p>
         </div>
     </div>
